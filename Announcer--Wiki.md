@@ -99,7 +99,8 @@ As how already explained, the categories are autobroadcasts too, but they're mor
 ![](https://i.imgur.com/fP17A3c.png) Please pay attention to the spaces from the config. Moving or deleting them will generate error and will make the config don't work. You shouldn't remove any spaces from the config, they're very important.
 ![](https://i.imgur.com/ulWEDpM.png)
 
-
 ## Placeholders
 If you want to use placeholders you need to download Placeholder API ([see installation](https://github.com/AnnouncerPlugin/AnnouncerPlus/wiki/Announcer--Wiki#installation)). The plugin can work without it, but you will not be able to use placeholders if you don't have it in your plugins folder.
 You can read all placeholders [all](https://www.spigotmc.org/wiki/placeholderapi-placeholders/#wikiPage).
+
+_List coming soon here._

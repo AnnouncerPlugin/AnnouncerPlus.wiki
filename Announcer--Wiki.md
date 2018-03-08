@@ -101,4 +101,10 @@ As how already explained, the categories are autobroadcasts too, but they're mor
 
 
 ## Placeholders
-If you want to use placeholders you need to download 
+If you want to use placeholders you need to download Placeholder API ([see installation](https://github.com/AnnouncerPlugin/AnnouncerPlus/wiki/Announcer--Wiki#installation)). The plugin can work without it, but you will not be able to use placeholders if you don't have it in your plugins folder.
+
+### Date placeholders
+%server_time_<format>%
+
+### Javascript placeholders
+%server_online% - 

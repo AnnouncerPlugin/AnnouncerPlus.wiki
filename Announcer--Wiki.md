@@ -19,3 +19,8 @@ The first review was given by Retopeticek, after only a few hours after the firs
 > players do not see messages, they only see [info] message one, however i can see messages as server owner (Apple_Pie)
 
 After some checks, there was no problem with the plugin, so no bugs were resolved in the next version. Here was a configuration error that was made by the author of the review. Again, in less that 24 hours, the 1.5 version was relased, because [Arthed](https://www.spigotmc.org/members/arthed.475942/) considered that 1.4 version was stable and a new version were necesary. There was improved the categories by adding fully customizable permissions for every autobroadcast category. In this version was also changed the help messages and improved some plugin messages by a better design of them.
+
+## Features
+The features that made the [Announcer+](https://www.spigotmc.org/resources/announcer.49294/) one of the best announcements plugin avaiable now are very important. A new feature of the plugin should be useful to server owners, and the project was made for every gamemode - normal servers, like Survival or Minigames and custom ones. For any server you need a custom announcement plugin, [Announcer+](https://www.spigotmc.org/resources/announcer.49294/) has features that can be enabled and disabled from the configuration file. If you're a server owner and you need a custom feature, we can do it. If we consider that it's awesome, we will add it to the plugin. If no, there is no problem, we can do a custom version only for your server! Here is a complete list with all the features that the plugin has. Please keep in mind, we will add a lot of new and amazing features to the plugin.
+
+**1. The plugin is free**

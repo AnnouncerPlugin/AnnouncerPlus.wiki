@@ -35,7 +35,7 @@ The features that made the [Announcer+](https://www.spigotmc.org/resources/annou
 
 **6. Categories -** thanks to [Dynamite_Jason](https://www.spigotmc.org/members/dynamite_jason.480515/), you can now customize your autobroadcast messages. For example, you can use categories if you want to make only one group of players (wich has a custom permission that you can setup from the configuration file) see a list of autobroadcasts. You can also set a dealy for every category.
 
-**7. PlaceholderAPI Suport -** you can use PlaceholderAPI plugin to get a lot of placeholders that you can use in the broadcast and autobroadcast messages.
+**7. PlaceholderAPI Support -** you can use PlaceholderAPI plugin to get a lot of placeholders that you can use in the broadcast and autobroadcast messages.
 
 **8. Title Broadcast -** make announcements in a new way. You can send titles without any JSON format in-game to all online players, using the /sendtitle command.
 
@@ -73,3 +73,13 @@ Drag and drop here the jar(s) that you've downloaded, then start your server.
 ## Configuration
 After downloading the plugins and starting your server you should see, in the plugins folder, another folder that is named Announcer. Here you will see a config.yml file, and after oppening it you can start customizing the plugin for your server.
 
+![](https://i.imgur.com/eaPRppn.png)
+
+The configuration file starts with the broadcast feature. The broadcast is an announcement, in the chat, that will be seen by all online players. It can be formatted in-game by the staff member (or player) that write the broadcast command. If you want to enable the broadcast, leave the ![](https://i.imgur.com/yFiGNXb.png) how it is. If you want to disable this feature on your server, all you have to do is to change it, in your config.yml to false, like this:
+
+
+![](https://i.imgur.com/a1UEVFs.png)
+
+
+   WrongCommand: '&cError: &fPlease use /broadcast <message>'
+   NoPermission: '&cError: &fYou don t have permission to use this command!'

@@ -35,7 +35,11 @@ The features that made the [Announcer+](https://www.spigotmc.org/resources/annou
 
 **6. Categories -** thanks to [Dynamite_Jason](https://www.spigotmc.org/members/dynamite_jason.480515/), you can now customize your autobroadcast messages. For example, you can use categories if you want to make only one group of players (wich has a custom permission that you can setup from the configuration file) see a list of autobroadcasts. You can also set a dealy for every category.
 
-**7. Fast reload -** no more reloads of the server that can make bugs to a lot of plugins. You can load changes faster with the /announcer reload command, in-game.
+**7. PlaceholderAPI Suport -** you can use PlaceholderAPI plugin to get a lot of placeholders that you can use in the broadcast and autobroadcast messages.
+
+**8. Title Broadcast -** make announcements in a new way. You can send titles without any JSON format in-game to all online players, using the /sendtitle command.
+
+**9. Fast reload -** no more reloads of the server that can make bugs to a lot of plugins. You can load changes faster with the /announcer reload command, in-game.
 
 
 ## Permissions
@@ -53,13 +57,19 @@ an.admin - Access to all [Announcer+](https://www.spigotmc.org/resources/announc
 
 If you are not using a permissions plugin, you don't have to worry. Not anybody will can use the commands from [Announcer+](https://www.spigotmc.org/resources/announcer.49294/), and if you aren't using one only players with op will can use the commands from our plugin.
 ## Installation
-The installation of the [Announcer+](https://www.spigotmc.org/resources/announcer.49294/) plugin is simple, and it should be easy. There is nothing more that you should do, no difference between installing this or other simple plugin. There are no dependencies, so you will not need any other plugin. First of all you should download the latest version of the plugin. If you want to download it now, all you have to do is to click the download button below.
- 
-![](https://i.imgur.com/mot0n18.png)
+The installation of the [Announcer+](https://www.spigotmc.org/resources/announcer.49294/) plugin is simple, and it should be easy. First of all you should download the latest version of the plugin. If you want to download it now, all you have to do is to click [here](https://www.spigotmc.org/resources/announcer.49294/download?version=211509).
+
+After you've downloaded the plugin open your server's folder, then the plugins folder.
 
 
-open your server, then the plugins folder.
 
+If you want to use [Placeholders API](https://www.spigotmc.org/resources/placeholderapi.6245/) you should download it too. You can download it by clicking [here](https://www.spigotmc.org/resources/placeholderapi.6245/download?version=210754). If you downloaded the plugin(s) open your server's folder, then the plugins folder.
 
 ![](https://i.imgur.com/ar09Yzb.png)
+
+
+Drag and drop here the jar(s) that you've downloaded, then start your server.
+
+## Configuration
+After downloading the plugins and starting your server you should see, in the plugins folder, another folder that is named Announcer. Here you will see a config.yml file, and after oppening it you can start customizing the plugin for your server.
 

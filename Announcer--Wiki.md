@@ -80,6 +80,25 @@ The configuration file starts with the broadcast feature. The broadcast is an an
 
 ![](https://i.imgur.com/a1UEVFs.png)
 
+You can change the default prefix if you want. The prefix will appear when the /broadcast, /bc and /anbc commands are used. You can also customize the error messages. For the moment, there are only two error messages that can be customized, but in the next updates we plan to add more. The WrongCommand error appears when somebody types only /broadcast, without any argument. The NoPermission error appears when a player don't have the permission to use the broadcast commands. You can customize these messages if you want that.
 
-   WrongCommand: '&cError: &fPlease use /broadcast <message>'
-   NoPermission: '&cError: &fYou don t have permission to use this command!'
+
+_**5. Autobroadcast -** keep your players informed about anything you want. Announcing an event, your website, how to report a hacker, donation links, the forum link, vote links etc. is a good idea. You can do it frequently and really easy._
+
+![](https://i.imgur.com/BbJ6fGC.png)
+
+As the broadcast feature, you can enable and disable the autobroadcast. Keep ![](https://i.imgur.com/yFiGNXb.png) to true if you want to keep it enabled, and change to false to disable it. The prefix is a default one for all default autobroadcasts. If you want to customize more the autobroadcast feature, you can use the categories to see custom prefixes for a list of maximum 20 categories. You can change the default autobroadcast prefix and you can use colorcodes and placeholders.
+The interval is the time, in seconds, between two messages, from the autobroadcast, will be shown in chat. If you set 30, there will be 30 seconds before every message from the autobroadcast.
+
+You can add messages to the list, delete or change the default ones. All messages must be written between two '', like this:
+![](https://i.imgur.com/xrrZfcJ.png)
+
+As how already explained, the categories are autobroadcasts too, but they're more customizable. If you want to start using categories, you must enable them by changing from Categories: false to ![](https://i.imgur.com/dqa816j.png). If you want to let only a grup or a player to see the messages from a category, you must remove the # that is before "      Permission: 'an.category1'", as you can see below.
+![](https://i.imgur.com/oIYdgwc.gif)
+
+![](https://i.imgur.com/fP17A3c.png) Please pay attention to the spaces from the config. Moving or deleting them will generate error and will make the config don't work. You shouldn't remove any spaces from the config, they're very important.
+![](https://i.imgur.com/ulWEDpM.png)
+
+
+## Placeholders
+If you want to use placeholders you need to download 
